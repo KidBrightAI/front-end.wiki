@@ -22,7 +22,7 @@ Enter repository name
 
 ![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew2.png)
 
-and stop here
+and stop here and copy the repository name `https://github.com/fllay/frontend.git`. We will use this link for GitHub repository mirroring.
 
 
 ![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew3.png)
