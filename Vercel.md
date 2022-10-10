@@ -21,8 +21,11 @@ We will sign up using email
 # Create a new project
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel8.png)
-we will import Third-party repository. The repository is `https://github.com/KidBrightAI/front-end.git`
+we will import Third-party repository. 
+
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel9.png)
+
+The repository is `https://github.com/KidBrightAI/front-end.git`. We can enter here.
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel10.png)
 
