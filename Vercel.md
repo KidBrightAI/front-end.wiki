@@ -14,7 +14,11 @@ We will sign up using email
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel5.png)
 
+You may need to verify your account using your cell phone. 
+
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel6.png)
+
+Choose Thailand, and enter your phone here.
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel7.png)
 
