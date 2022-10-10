@@ -50,9 +50,11 @@ Vercel will build the web automatically but It will be fail since the command to
 
 # Modify build commands
 
-To modify build commands, we need to go to Setting menu.
+To modify build commands, we need to go to Setting menu. First of all, we need to go to project list
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel14.png)
+
+Then, we can choose our project
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel15.png)
 
