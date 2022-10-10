@@ -75,12 +75,16 @@ We need to redeploy our project. First we go to Deployment menu
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel19.png)
 
-Then we click options menu
+Then we click options menu and click Redeploy. 
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel20.png)
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel21.png)
 
+It will take a while to compile the project
+
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel22.png)
+
+If it successes, you will se the first page of kidbrightAI app here and you can click the link to go to the app 
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel23.png)
