@@ -71,8 +71,11 @@ We will use `npm run generate` for `Build Command` and `npm run dev` for `Develo
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel18.png)
 
 # Deployment
+We need to redeploy our project. First we go to Deployment menu
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel19.png)
+
+Then we click options menu
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel20.png)
 
