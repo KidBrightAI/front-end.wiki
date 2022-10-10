@@ -33,7 +33,11 @@ The repository is `https://github.com/KidBrightAI/front-end.git`. We can enter h
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel10.png)
 
+Vercel needs your own repository and, hence, you need to let Vercel know which Git you use. In this case, we will use GitHub. 
+
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel11.png)
+
+Now you can name your repository
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel12.png)
 
