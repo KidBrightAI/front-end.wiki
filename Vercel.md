@@ -58,9 +58,15 @@ Then, we can choose our project
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel15.png)
 
+Go to Setting
+
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel16.png)
 
+We need to modify `Build Command` and `Development command`
+
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel17.png)
+
+We will use `npm run generate` for `Build Command` and `npm run dev` for `Development command`
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel18.png)
 
