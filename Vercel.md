@@ -41,4 +41,9 @@ Now you can name your repository
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel12.png)
 
+Vercel will build the web automatically but It will be fail since the command to build is wrong.
+
+
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel13.png)
+
+
