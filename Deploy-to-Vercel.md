@@ -74,3 +74,10 @@ To https://github.com/fllay/frontend.git
  * [new reference]   origin/HEAD -> origin/HEAD
  * [new reference]   origin/main -> origin/main
 ```
+
+We can now check our repository to see all files are now in our repository
+
+![](https://github.com/fllay/aiBasix/blob/cdabf150850abb0fa547bab49004ed2d1f6bf983/gitHub4.png)
+
+
+
