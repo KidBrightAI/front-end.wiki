@@ -70,6 +70,8 @@ We will use `npm run generate` for `Build Command` and `npm run dev` for `Develo
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel18.png)
 
+# Deployment
+
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel19.png)
 
 ![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel20.png)
