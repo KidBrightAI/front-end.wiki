@@ -3,24 +3,15 @@ What we need
 2. Github CLI on your computer
 3. Vercel Account
 
-1. We need to mirror KidbrightAI app to our GitHub.
+Steps
 
-Install GitHub desktop [here](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop) and authenticate your account [here](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/authenticating-to-github)
+1. Mirror KidbrightAI app to our GitHub.
+2. Create Vercel Project
+3. Set Vercel project to use our mirrored repository
+4. Deploy 
 
-open Git bash
 
-Create a project directory
-
-`mkdir projects`
-
-change to the project directory
-
-`cd projects`
-
-git clone KidbrightAI app from KidbrightAI GitHub
-
-`git clone https://github.com/KidBrightAI/front-end.git`
-
+# Prepare a repository for Kidbrigh
 
 Create new GitHub repository 
 
@@ -35,3 +26,23 @@ and stop here
 
 
 ![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew3.png)
+
+
+
+# Mirror repository
+
+First of all, install GitHub Desktop [here](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop) and authenticate your account [here](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/authenticating-to-github)
+
+open Git bash
+
+Create a project directory
+
+`mkdir projects`
+
+change to the project directory
+
+`cd projects`
+
+git clone KidbrightAI app from KidbrightAI GitHub
+
+`git clone https://github.com/KidBrightAI/front-end.git`
