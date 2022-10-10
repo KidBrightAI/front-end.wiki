@@ -1,6 +1,6 @@
 Vercel is a free web hosting with CI/CD capability.
 
-#Vercel Sign up
+# Vercel Sign up
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel1.png)
 
