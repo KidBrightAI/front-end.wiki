@@ -52,22 +52,22 @@ Vercel will build the web automatically but It will be fail since the command to
 
 To modify build commands, we need to go to Setting menu.
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel14.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel14.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel15.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel15.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel16.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel16.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel17.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel17.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel18.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel18.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel19.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel19.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel20.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel20.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel21.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel21.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel22.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel22.png)
 
-![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel23.png)
+![](https://github.com/fllay/aiBasix/blob/13506e61fd9af1425d9a89382ca7f6fd5c03251a/vercel23.png)
