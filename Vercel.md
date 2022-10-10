@@ -8,8 +8,6 @@ We will sign up using email
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel2.png)
 
-
-
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel3.png)
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel4.png)
@@ -19,6 +17,8 @@ We will sign up using email
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel6.png)
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel7.png)
+
+# Create a new project
 
 ![](https://github.com/fllay/aiBasix/blob/4a5cd4b5b5de28ca76a7153d5ca9d6fb4c24bc64/vercel8.png)
 
