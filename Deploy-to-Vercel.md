@@ -46,3 +46,6 @@ change to the project directory
 git clone KidbrightAI app from KidbrightAI GitHub
 
 `git clone https://github.com/KidBrightAI/front-end.git`
+
+`cd front-end`
+
