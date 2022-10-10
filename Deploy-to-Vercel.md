@@ -26,3 +26,12 @@ Create new GitHub repository
 
 ![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew.png)
  
+
+Enter repository name
+
+![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew2.png)
+
+and stop here
+
+
+![](https://github.com/fllay/aiBasix/blob/94e07f84fe11e1aad67f59dd5b9fd1442e46fcf9/gitHubNew3.png)
